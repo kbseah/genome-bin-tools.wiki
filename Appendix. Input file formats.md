@@ -2,7 +2,7 @@ Trouble with importing data? Using some other software tool to generate the cove
 
 `gbtools` uses the `read.table()` function in R to import data, with tab-separated fields as default. Data must be text files. Lines starting with `#` are ignored as comments, and the single-quote character `'` will also throw an error.
 
-# Coverage tables
+## Coverage tables
 
 The default output from BBtools `pileup.sh` or the `covstats=` output from `bbmap.sh` (also in the BBtools suite) can be used immediately after removing the `#` in the header line (otherwise the header fields will not be imported). 
 
@@ -14,7 +14,7 @@ ID	Avg_fold	Length	Ref_GC
 ```
 Columns with any other header names will be ignored.
 
-# Marker tables
+## Marker tables
 
 The perl script `parse_phylotype_result.pl` is provided to reformat the output from Amphora2 phylotyping for input to `gbtools`. The input is a tab-separated text file with scaffold IDs, marker IDs, name of the marker gene, and a taxonomy string. 
 
@@ -32,7 +32,7 @@ If certain fields in the taxonomy string are missing, e.g. if the classification
 
 If there is no markerid or gene name (e.g. if you use Blobology-like annotation by Blastn of complete scaffolds), then you can enter dummy values or "NA" in those fields.
 
-# SSU marker table
+## SSU marker table
 
 The perl script `get_ssu_for_genome_bin_tools.pl` runs `barrnap` and calls Usearch to compare the extracted SSU sequences to a local copy of the Silva database to assign taxonomy.
 
@@ -46,7 +46,7 @@ Columns with other header names will be ignored.
 
 If no taxonomy information is available (e.g. you did not choose to run the classifier), simply fill those fields with NA or dummy variables. Empty fields will be filled with blanks on import.
 
-# tRNA marker table
+## tRNA marker table
 
 The tabular output from tRNAscan-SE can be directly used. Input is a space-separated text file. Fields are separated by one or more spaces (exact number doesn't matter). 
 
@@ -56,6 +56,6 @@ Fields are in the order: scaffold ID, tRNA #, tRNA begin position, tRNA end posi
 
 `gbtools` only cares about scaffold ID and tRNA type (i.e. the 1st and 5th columns). If you reformat the result of some other tRNA finder, the other fields can be filled in with dummy values.
 
-# User-supplied annotation tables
+## User-supplied annotation tables
 
 Must be a data.frame object with at least two columns, one of which has name `scaffold`. The second column must be numeric if the data is meant for plotting, otherwise it can be of any type.
