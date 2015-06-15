@@ -39,4 +39,4 @@ Cite dependencies if you use them:
 Contact: Brandon Seah (`kbseah@mpi-bremen.de`)
 
 ## First step...
-[Read the introduction](./0.\ Introduction.Md)
+[Read the introduction](./0.\ Introduction)
