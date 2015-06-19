@@ -34,6 +34,7 @@ Cite dependencies if you use them:
 * **AMPHORA2** - Wu M, Scott AJ. 2012. Bioinformatics 28 (7) : 1033-1034.
 * **barrnap** - Seemann T. 2014. barrnap (http://www.vicbioinformatics.com/software.barrnap.shtml)
 * **Usearch** - Edgar RC 2010. Bioinformatics 26 (19) : 2460-2461.
+* **Vsearch** - https://github.com/torognes/vsearch
 * **ARB-SILVA** - Quast C et al. 2013. Nucleic Acids Research 41 (D1) : D590-D596.
 * **tRNAscan-SE** - Lowe T, Eddy S. 1997. Nucleic Acids Research 25 : 955-964.
 * **Blobology** - Kumar S et al. 2013. Frontiers in Genetics 4 : 237
