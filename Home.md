@@ -26,7 +26,7 @@ Problems with input file formats? Read [the appendix](Appendix.\ Input\ file\ fo
 ## Citations 
 
 Cite: Brandon Seah (2015), genome-bin-tools, Online: https://github.com/kbseah/genome-bin-tools
-or via Zenodo: [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.18530.svg)](http://dx.doi.org/10.5281/zenodo.18530)
+or via Zenodo: [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.18785.svg)](http://dx.doi.org/10.5281/zenodo.18785)
 
 Cite dependencies if you use them:
 * **R** -  R Core Team. 2014. R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. (http://www.R-project.org/)
