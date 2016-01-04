@@ -1,5 +1,7 @@
 # gbtools: Interactive metagenome visualization and binning in R
 
+**Read the paper**: Seah BK and Gruber-Vodicka HR (2015). [gbtools: Interactive visualization of metagenome bins in R](http://journal.frontiersin.org/article/10.3389/fmicb.2015.01451/abstract). Front. Microbiol. 6:1451. 
+
 ## Quick start
 
 Assuming you already have metagenomes assembled, coverage calculated by mapping, marker genes identified and taxonomically classified. What next?
@@ -25,7 +27,7 @@ Problems with input file formats? Read [the appendix](Appendix.\ Input\ file\ fo
 
 ## Citations 
 
-Citation: Seah BK and Gruber-Vodicka HR (2015). gbtools: Interactive visualization of metagenome bins in R. Front. Microbiol. 6:1451. [doi: 10.3389/fmicb.2015.01451](http://journal.frontiersin.org/article/10.3389/fmicb.2015.01451/abstract)
+**Citation**: Seah BK and Gruber-Vodicka HR (2015). gbtools: Interactive visualization of metagenome bins in R. Front. Microbiol. 6:1451. [doi: 10.3389/fmicb.2015.01451](http://journal.frontiersin.org/article/10.3389/fmicb.2015.01451/abstract)
 
 Cite dependencies if you use them:
 * **R** -  R Core Team. 2014. R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. (http://www.R-project.org/)
