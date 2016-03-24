@@ -1,5 +1,7 @@
 Trouble with importing data? Using some other software tool to generate the coverage/marker annotations etc.? The formats for the input files are described here.
 
+Input files can also be checked with the `input_validator.pl` script in the `acccessory_scripts` folder. See section 3c for details.
+
 `gbtools` uses the `read.table()` function in R to import data, with tab-separated fields as default. Data must be text files. Lines starting with `#` are ignored as comments, and the single-quote character `'` will also throw an error.
 
 ## Coverage tables
