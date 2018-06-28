@@ -44,4 +44,4 @@ Contact: Brandon Seah (`kbseah@mpi-bremen.de`)
 
 ## First step...
 
-[Read the introduction](./0.\ Introduction)
+[[Read the introduction|0.\ Introduction]]
